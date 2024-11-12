@@ -15,5 +15,4 @@ This project is a web-based application for managing products, orders, and users
 
 ## Getting Started
 - [Installation Guide](Installation-Guide)
-- [API Documentation](API-Documentation)
 
